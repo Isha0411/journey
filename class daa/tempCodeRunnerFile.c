@@ -1,0 +1,1 @@
+printf("\n sorted array is :");
